@@ -1,0 +1,30 @@
+# Robot Framework Configuration File
+# This file configures Robot Framework settings for the project
+# Reference: https://robot-framework.readthedocs.io/en/stable/conf/
+
+paths:
+  - tests
+  - resources
+
+documentation: IMDb Top Rated Movies Scraping Automation Suite
+
+tasks:
+  IMDb Scraping:
+    command: robot
+    args:
+      - --outputdir
+      - ./output
+      - --log
+      - ./output/log.html
+      - --report
+      - ./output/report.html
+      - tests/imdb_scraping_test.robot
+
+profiles:
+  headless:
+    env:
+      RF_HEADLESS: "true"
+
+  debug:
+    env:
+      RF_DEBUG: "true"

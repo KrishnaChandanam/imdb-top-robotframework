@@ -1,0 +1,608 @@
+{"level":30,"time":"2025-12-16T15:35:51.829Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Listening on 127.0.0.1:60228"}
+{"level":30,"time":"2025-12-16T15:35:52.880Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-12-16T15:35:53.416Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Adding browser to stack: chromium, version: 143.0.7499.4"}
+{"level":30,"time":"2025-12-16T15:35:53.416Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-12-16T15:35:53.417Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-12-16T15:35:53.421Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-12-16T15:35:53.421Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@3a346fafbd9dcf9ca0eba9594691409e\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=c2f7ed8f-f732-47f9-be4f-8e4b737392ea\"}"}
+{"level":30,"time":"2025-12-16T15:35:53.426Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Setting default timeout for context context=0da4751e-fc68-4ced-9f1c-18a0e6371555 to 10000"}
+{"level":30,"time":"2025-12-16T15:35:53.426Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Changed active context: context=0da4751e-fc68-4ced-9f1c-18a0e6371555"}
+{"level":30,"time":"2025-12-16T15:35:53.615Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Video path: undefined"}
+{"level":30,"time":"2025-12-16T15:35:53.615Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Changed active page"}
+{"level":30,"time":"2025-12-16T15:35:56.442Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method newPage"}
+{"level":30,"time":"2025-12-16T15:36:00.448Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method click"}
+{"level":30,"time":"2025-12-16T15:36:00.449Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with button:has-text(\"Accept\") in page."}
+{"level":30,"time":"2025-12-16T15:36:00.540Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method click"}
+{"level":30,"time":"2025-12-16T15:36:06.551Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElements"}
+{"level":30,"time":"2025-12-16T15:36:06.551Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is disabled, return Locator: li in page."}
+{"level":30,"time":"2025-12-16T15:36:06.551Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Wait element to reach attached state."}
+{"level":30,"time":"2025-12-16T15:36:06.562Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Found 318 elements."}
+{"level":30,"time":"2025-12-16T15:36:06.568Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElements"}
+{"level":30,"time":"2025-12-16T15:36:06.571Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.571Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=0 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.575Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.577Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.577Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=0 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.591Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=0 containing LanguageEnglish (United States)"}
+{"level":30,"time":"2025-12-16T15:36:06.591Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.594Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.594Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=1 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.597Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.598Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.598Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=1 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.603Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=1 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.604Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.606Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.606Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=2 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.608Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.610Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.610Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=2 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.614Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=2 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.614Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.616Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.616Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=3 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.618Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.619Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.619Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=3 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.624Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=3 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.624Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.625Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.626Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=4 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.628Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.629Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.629Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=4 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.633Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=4 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.633Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.634Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.634Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=5 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.637Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.637Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.638Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=5 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.641Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=5 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.641Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.643Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.643Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=6 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.645Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.646Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.646Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=6 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.650Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=6 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.650Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.652Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.652Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=7 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.654Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.655Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.655Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=7 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.659Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=7 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.659Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.661Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.661Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=8 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.663Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.664Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.664Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=8 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.668Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=8 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.668Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.670Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.670Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=9 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.672Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.673Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.673Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=9 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.677Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=9 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.677Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.679Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.679Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=10 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.681Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.682Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.682Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=10 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.686Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=10 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.686Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.688Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.688Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=11 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.690Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.691Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.691Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=11 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.694Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=11 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.694Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.696Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.696Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=12 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.698Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.699Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.699Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=12 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.703Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=12 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.703Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.705Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.705Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=13 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.707Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.708Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.708Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=13 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.712Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=13 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.712Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.713Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.713Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=14 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.716Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.716Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.716Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=14 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.720Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=14 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.720Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.722Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.722Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=15 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.724Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.725Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.725Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=15 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.729Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=15 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.729Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.731Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.731Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=16 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.733Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.734Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.734Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=16 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.737Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=16 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.737Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.739Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.739Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=17 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.741Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.742Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.742Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=17 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.746Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=17 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.746Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.748Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.748Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=18 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.750Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.751Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.751Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=18 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.754Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=18 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.754Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.756Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.756Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=19 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.758Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.759Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.759Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=19 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.762Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=19 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.762Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.764Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.764Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=20 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.766Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.767Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.767Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=20 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.771Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=20 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.771Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.772Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.772Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=21 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.803Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.806Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.806Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=21 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.812Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=21 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.812Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.814Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.814Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=22 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.817Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.818Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.818Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=22 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.822Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=22 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.822Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.823Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.823Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=23 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.826Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.826Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.826Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=23 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.830Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=23 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.830Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.832Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.832Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=24 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.835Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.835Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.835Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=24 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.839Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=24 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.839Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.841Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.841Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=25 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.843Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.844Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.844Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=25 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.848Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=25 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.848Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.849Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.849Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=26 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.852Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.853Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.853Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=26 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.856Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=26 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.856Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.858Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.858Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=27 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.860Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.861Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.861Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=27 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.865Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=27 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.865Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.866Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.866Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=28 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.869Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.870Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.870Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=28 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.873Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=28 containing "}
+{"level":30,"time":"2025-12-16T15:36:06.873Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.875Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.875Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=29 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.877Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.878Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.878Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=29 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.882Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=29 containing #1\nThe Shawshank Redemption\n19942h 22mR\n9.3\n (3.1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.882Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.885Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.885Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=30 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.887Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.888Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.888Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=30 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.892Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=30 containing #2\nThe Godfather\n19722h 55mR\n9.2\n (2.2M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.892Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.894Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.894Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=31 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.897Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.898Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.898Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=31 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.902Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=31 containing #3\nThe Dark Knight\n20082h 32mPG-13\n9.1\n (3.1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.902Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.904Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.904Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=32 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.907Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.907Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.907Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=32 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.911Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=32 containing #4\nThe Godfather Part II\n19743h 22mR\n9.0\n (1.5M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.911Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.914Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.914Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=33 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.916Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.917Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.917Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=33 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.921Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=33 containing #5\n12 Angry Men\n19571h 36mApproved\n9.0\n (963K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.921Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.924Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.924Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=34 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.926Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.927Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.927Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=34 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.931Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=34 containing #6\nThe Lord of the Rings: The Return of the King\n20033h 21mPG-13\n9.0\n (2.1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.931Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.933Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.933Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=35 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.936Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.937Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.937Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=35 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.941Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=35 containing #7\nSchindler's List\n19933h 15mR\n9.0\n (1.6M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.941Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.943Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.943Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=36 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.946Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.946Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.946Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=36 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.950Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=36 containing #8\nThe Lord of the Rings: The Fellowship of the Ring\n20012h 58mPG-13\n8.9\n (2.2M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.950Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.953Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.953Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=37 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.955Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.956Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.956Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=37 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.959Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=37 containing #9\nPulp Fiction\n19942h 34mR\n8.8\n (2.4M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.959Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.962Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.962Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=38 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.964Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.965Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.965Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=38 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.968Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=38 containing #10\nThe Good, the Bad and the Ugly\n19662h 58mR\n8.8\n (879K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.968Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.971Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.971Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=39 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.973Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.974Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.974Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=39 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.978Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=39 containing #11\nThe Lord of the Rings: The Two Towers\n20022h 59mPG-13\n8.8\n (1.9M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.978Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.980Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.980Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=40 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.983Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.983Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.983Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=40 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.987Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=40 containing #12\nForrest Gump\n19942h 22mPG-13\n8.8\n (2.4M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.987Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.990Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.990Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=41 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.992Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.993Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.993Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=41 in page."}
+{"level":30,"time":"2025-12-16T15:36:06.997Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=41 containing #13\nFight Club\n19992h 19mR\n8.8\n (2.5M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:06.997Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:06.999Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:06.999Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=42 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.001Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.002Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.002Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=42 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.006Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=42 containing #14\nInception\n20102h 28mPG-13\n8.8\n (2.8M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.006Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.009Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.009Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=43 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.011Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.012Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.012Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=43 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.015Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=43 containing #15\nStar Wars: Episode V - The Empire Strikes Back\n19802h 4mPG\n8.7\n (1.5M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.015Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.018Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.018Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=44 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.020Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.021Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.021Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=44 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.025Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=44 containing #16\nThe Matrix\n19992h 16mR\n8.7\n (2.2M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.025Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.027Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.027Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=45 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.030Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.030Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.030Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=45 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.034Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=45 containing #17\nGoodfellas\n19902h 25mR\n8.7\n (1.4M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.034Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.037Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.037Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=46 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.039Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.040Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.040Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=46 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.043Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=46 containing #18\nInterstellar\n20142h 49mPG-13\n8.7\n (2.4M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.043Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.046Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.046Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=47 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.048Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.049Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.049Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=47 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.052Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=47 containing #19\nOne Flew Over the Cuckoo's Nest\n19752h 13mR\n8.6\n (1.1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.052Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.055Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.055Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=48 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.057Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.058Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.058Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=48 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.061Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=48 containing #20\nSe7en\n19952h 7mR\n8.6\n (2M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.062Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.064Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.064Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=49 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.066Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.067Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.067Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=49 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.071Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=49 containing #21\nIt's a Wonderful Life\n19462h 10mPG\n8.6\n (543K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.071Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.074Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.074Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=50 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.077Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.078Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.078Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=50 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.081Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=50 containing #22\nThe Silence of the Lambs\n19911h 58mR\n8.6\n (1.7M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.081Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.084Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.084Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=51 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.086Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.087Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.087Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=51 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.091Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=51 containing #23\nSeven Samurai\n19543h 27mNot Rated\n8.6\n (397K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.091Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.094Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.094Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=52 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.096Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.097Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.097Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=52 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.100Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=52 containing #24\nSaving Private Ryan\n19982h 49mR\n8.6\n (1.6M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.100Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.103Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.103Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=53 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.105Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.106Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.106Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=53 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.110Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=53 containing #25\nThe Green Mile\n19993h 9mR\n8.6\n (1.5M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.110Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.112Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.112Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=54 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.114Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.115Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.115Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=54 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.119Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=54 containing #26\nCity of God\n20022h 10mR\n8.6\n (859K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.119Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.121Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.121Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=55 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.124Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.124Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.124Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=55 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.128Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=55 containing #27\nLife Is Beautiful\n19971h 56mPG-13\n8.6\n (800K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.128Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.131Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.131Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=56 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.133Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.134Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.134Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=56 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.138Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=56 containing #28\nTerminator 2: Judgment Day\n19912h 17mR\n8.6\n (1.3M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.138Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.140Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.140Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=57 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.142Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.143Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.143Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=57 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.147Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=57 containing #29\nStar Wars: Episode IV - A New Hope\n19772h 1mPG\n8.6\n (1.5M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.147Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.149Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.150Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=58 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.152Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.153Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.153Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=58 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.157Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=58 containing #30\nBack to the Future\n19851h 56mPG\n8.5\n (1.4M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.157Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.159Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.159Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=59 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.162Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.163Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.163Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=59 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.167Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=59 containing #31\nSpirited Away\n20012h 4mPG\n8.6\n (946K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.167Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.169Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.169Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=60 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.171Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.172Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.172Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=60 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.176Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=60 containing #32\nThe Pianist\n20022h 30mR\n8.5\n (996K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.176Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.179Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.179Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=61 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.181Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.182Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.182Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=61 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.185Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=61 containing #33\nGladiator\n20002h 35mR\n8.5\n (1.8M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.185Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.188Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.188Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=62 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.190Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.191Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.191Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=62 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.194Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=62 containing #34\nParasite\n20192h 12mR\n8.5\n (1.1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.194Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.197Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.197Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=63 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.199Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.200Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.200Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=63 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.204Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=63 containing #35\nPsycho\n19601h 49mR\n8.5\n (775K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.204Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.207Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.207Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=64 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.209Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.210Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.210Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=64 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.214Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=64 containing #36\nGrave of the Fireflies\n19881h 28mNot Rated\n8.5\n (372K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.214Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.216Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.216Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=65 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.219Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.220Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.220Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=65 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.223Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=65 containing #37\nThe Lion King\n19941h 28mG\n8.5\n (1.2M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.223Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.226Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.226Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=66 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.228Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.229Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.229Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=66 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.232Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=66 containing #38\nHarakiri\n19622h 13mNot Rated\n8.6\n (88K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.232Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.235Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.235Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=67 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.237Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.238Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.238Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=67 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.242Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=67 containing #39\nThe Departed\n20062h 31mR\n8.5\n (1.5M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.242Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.244Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.244Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=68 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.246Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.247Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.247Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=68 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.251Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=68 containing #40\nWhiplash\n20141h 46mR\n8.5\n (1.1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.251Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.253Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.253Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=69 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.256Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.256Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.256Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=69 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.260Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=69 containing #41\nThe Prestige\n20062h 10mPG-13\n8.5\n (1.6M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.260Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.262Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.263Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=70 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.265Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.266Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.266Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=70 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.269Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=70 containing #42\nAmerican History X\n19981h 59mR\n8.5\n (1.3M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.269Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.272Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.272Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=71 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.274Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.275Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.275Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=71 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.281Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=71 containing #43\nLéon: The Professional\n19941h 50mR\n8.5\n (1.3M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.281Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.284Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.284Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=72 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.287Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.288Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.288Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=72 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.292Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=72 containing #44\nSpider-Man: Across the Spider-Verse\n20232h 20mPG\n8.5\n (496K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.292Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.294Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.294Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=73 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.297Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.297Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.297Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=73 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.302Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=73 containing #45\nCinema Paradiso\n19882h 54mPG\n8.5\n (313K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.302Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.305Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.305Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=74 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.308Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.309Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.309Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=74 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.312Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=74 containing #46\nCasablanca\n19421h 42mPG\n8.5\n (648K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.312Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.315Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.315Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=75 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.318Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.319Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.319Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=75 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.323Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=75 containing #47\nThe Intouchables\n20111h 52mR\n8.5\n (1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.323Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.325Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.325Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=76 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.328Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.328Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.328Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=76 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.332Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=76 containing #48\nThe Usual Suspects\n19951h 46mR\n8.5\n (1.2M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.332Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.335Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.335Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=77 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.337Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.338Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.338Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=77 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.342Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=77 containing #49\nAlien\n19791h 57mR\n8.5\n (1M)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.342Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.344Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.344Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=78 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.347Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getElement"}
+{"level":30,"time":"2025-12-16T15:36:07.348Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.348Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Strict mode is enabled, find Locator with li >> nth=78 in page."}
+{"level":30,"time":"2025-12-16T15:36:07.352Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Retrieved text for element li >> nth=78 containing #50\nModern Times\n19361h 27mG\n8.5\n (282K)\nRate\nMark as watched"}
+{"level":30,"time":"2025-12-16T15:36:07.352Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getText"}
+{"level":30,"time":"2025-12-16T15:36:07.405Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-12-16T15:36:07.413Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Removed page=b64d04ca-00a9-4a5c-8090-327d0699efa0 from context=0da4751e-fc68-4ced-9f1c-18a0e6371555 page stack"}
+{"level":30,"time":"2025-12-16T15:36:07.506Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:13622:59)
+    at PlaywrightServer.setTimeout (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:13873:57)
+    at Object.onReceiveHalfClose (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:519:35)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-12-16T15:36:07.510Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-16T15:36:07.510Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:13622:59)
+    at PlaywrightServer.setTimeout (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/index.js:13873:57)
+    at Object.onReceiveHalfClose (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (/Users/chandanamkrishna/Documents/Projects/imdb-dashboard-rfw/venv/lib/python3.13/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:519:35)
+    at endReadableNT (node:internal/streams/readable:1701:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-12-16T15:36:07.512Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-16T15:36:07.512Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-16T15:36:07.561Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-12-16T15:36:07.561Z","pid":94056,"hostname":"ET-K4X2TT6711","msg":"End of node method closeAllBrowsers"}
